@@ -1,0 +1,32 @@
+<nav>
+    <div class="logo">
+        <h1><a href="/">BlogHub</a></h1>
+        
+    </div>
+    <div class="links">
+        <div class="search-btn">
+            <input type="text" id="myInput" onmouseover=DisplayInput() onmouseout=TakeInput()>
+            <button id="myButton" onmouseover=DisplayInput() onmouseout=TakeInput() > <i class="fa-solid fa-magnifying-glass"></i>search</button>
+        </div>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="#articles">Blogs</a></li>
+            <li><a href="create">Create</a></li>
+            <li><a href="/about">about</a></li>
+            <li><a href="/profile">profile</a></li>
+        </ul>
+    </div>
+    <script>
+        var mySpace = document.getElementById('myInput')
+        var button = document.getElementById('myButton')
+        function DisplayInput(){
+            mySpace.style.display = 'block'
+            mySpace.style.transition = '1s'
+        }
+        function TakeInput(){
+            mySpace.style.display = 'none'
+            mySpace.style.transition = '1s'
+        }
+        
+    </script>
+</nav>
