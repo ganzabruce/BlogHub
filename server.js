@@ -8,6 +8,7 @@ require('dotenv').config()
 //database connection 
 connectDB();
 
+
 //middleware 
 app.use(express.static('public'))
 app.use(expressLayout)
